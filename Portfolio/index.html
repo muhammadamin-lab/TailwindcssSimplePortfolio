@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Amin | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-dark': '#1f2937', 
+                        'accent': '#ef4444',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-primary-dark hover:text-accent transition duration-300">
+                Muhammad Amin
+            </a>
+            <div class="space-x-4 hidden md:block">
+                <a href="#about" class="nav-link text-gray-600 hover:text-accent transition duration-300">About</a>
+                <a href="#skills" class="nav-link text-gray-600 hover:text-accent transition duration-300">Skills</a>
+                <a href="#projects" class="nav-link text-gray-600 hover:text-accent transition duration-300">Projects</a>
+                <a href="#contact" class="nav-link text-gray-600 hover:text-accent transition duration-300">Contact</a>
+            </div>
+           
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="bg-primary-dark text-white py-20 md:py-32">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <img src="./unnamed.jpg" alt="Profile Picture" 
+                     class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-accent object-cover">
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-4">
+                    Hi, I'm <span class="text-accent">Muhammad Amin</span>
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 font-light">
+                    A Frontend Developer passionate about building beautiful and responsive web applications.
+                </p>
+                <a href="#projects" class="inline-block bg-accent hover:bg-red-600 text-white font-bold py-3 px-8 rounded-lg shadow-lg transition duration-300 transform hover:scale-105">
+                    View My Work
+                </a>
+            </div>
+        </section>
+
+        <section id="about" class="py-16 md:py-24">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 border-b-4 border-accent inline-block pb-1">
+                    About Me
+                </h2>
+                <div class="max-w-3xl mx-auto text-lg leading-relaxed space-y-4">
+                    <p>
+                        I am a dedicated Frontend Developer with a strong foundation in Information Technology. I specialize in building modern, responsive, and user-friendly interfaces using HTML, CSS, JavaScript, TailwindCSS, and React.
+                    </p>
+                    <p>
+                        My focus is on creating clean, scalable UI components and delivering smooth, high-performance experiences that users love. I enjoy working in collaborative environments and tackling challenging problems with creative solutions.
+                    </p>
+                    <p>Outside of coding, I love hiking and exploring new technologies to stay updated with the latest trends in web development.</p>
+                    <p><b>Let’s build something amazing together!</b></p>
+                </div>
+            </div>
+        </section>
+
+      
+        <section id="skills" class="bg-gray-100 py-16 md:py-24">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 border-b-4 border-accent inline-block pb-1">
+                    Technical Skills
+                </h2>
+                <div class="max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                    
+                 
+                    <div class="p-6 bg-white rounded-lg shadow-lg hover:shadow-xl transition duration-300 transform hover:translate-y-[-5px]">
+                        <p class="text-2xl font-semibold mb-2">HTML & CSS</p>
+                        <p class="text-gray-500">Structure & Styling</p>
+                    </div>
+
+                    <div class="p-6 bg-white rounded-lg shadow-lg hover:shadow-xl transition duration-300 transform hover:translate-y-[-5px]">
+                        <p class="text-2xl font-semibold mb-2">JavaScript</p>
+                        <p class="text-gray-500">Core Logic</p>
+                    </div>
+
+                    <div class="p-6 bg-white rounded-lg shadow-lg hover:shadow-xl transition duration-300 transform hover:translate-y-[-5px]">
+                        <p class="text-2xl font-semibold mb-2">React </p>
+                        <p class="text-gray-500">Frontend Frameworks</p>
+                    </div>
+
+                    <div class="p-6 bg-white rounded-lg shadow-lg hover:shadow-xl transition duration-300 transform hover:translate-y-[-5px]">
+                        <p class="text-2xl font-semibold mb-2">Node.js & Express</p>
+                        <p class="text-gray-500">Backend Development</p>
+                    </div>
+
+                    <div class="p-6 bg-white rounded-lg shadow-lg hover:shadow-xl transition duration-300 transform hover:translate-y-[-5px]">
+                        <p class="text-2xl font-semibold mb-2">MongoDB</p>
+                        <p class="text-gray-500">Database</p>
+                    </div>
+
+                    <div class="p-6 bg-white rounded-lg shadow-lg hover:shadow-xl transition duration-300 transform hover:translate-y-[-5px]">
+                        <p class="text-2xl font-semibold mb-2">Tailwind CSS</p>
+                        <p class="text-gray-500">Utility Styling</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-16 md:py-24">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 border-b-4 border-accent inline-block pb-1">
+                    Featured Projects
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                    
+                    <div class="bg-white rounded-lg shadow-xl overflow-hidden transform hover:scale-[1.02] transition duration-300">
+                        <img src="./nuet.JPG" alt="Project 1" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Muet Student Portal Platform</h3>
+                            <p class="text-gray-600 mb-4">A responsive web application that allows MUET students to access course details, submit assignments, view exam schedules and results, and receive important notifications. Designed to simplify academic management and enhance the student experience.</p>
+                            <a href="https://muetportalbymuhammadamin.netlify.app/" class="text-accent hover:text-red-600 font-semibold">View Details &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-xl overflow-hidden transform hover:scale-[1.02] transition duration-300">
+                        <img src="./school.JPG" alt="Project 2" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">School Management App</h3>
+                            <p class="text-gray-600 mb-4">A clean and responsive frontend website designed for a school, showcasing pages like home, about, courses, gallery, and contact. Built using HTML, CSS, and JavaScript with a focus on user-friendly navigation and modern design.</p>
+                            <a href="https://shahlatifschool.netlify.app/" class="text-accent hover:text-red-600 font-semibold">View Details &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-xl overflow-hidden transform hover:scale-[1.02] transition duration-300">
+                        <img src="./portfolio.JPG" alt="Project 3" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Portfolio Template</h3>
+                            <p class="text-gray-600 mb-4">A modern and responsive personal portfolio template designed to showcase projects, skills, and experience. Built with HTML, CSS, and JavaScript, it features sections like About Me, Projects, Skills, and Contact, with a clean design and smooth navigation. Perfect for developers, designers, or professionals to present their work online.</p>
+                            <a href="https://personalportfoliotemplate.netlify.app/" class="text-accent hover:text-red-600 font-semibold">View Details &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="bg-primary-dark text-white py-16 md:py-24">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-12 border-b-4 border-accent inline-block pb-1">
+                    Get In Touch
+                </h2>
+                <p class="text-xl mb-8 max-w-2xl mx-auto">
+                    Have a project in mind or just want to say hello? Send me a message!
+                </p>
+                
+                <form class="max-w-lg mx-auto space-y-6" data-netlify="true" method="post" name="contact">
+                    <input type="hidden" name="form-name" value="contact" />
+                    <input type="text" required placeholder="Your Name" class="w-full p-3 rounded-lg bg-gray-700 border border-gray-600 text-white focus:ring-accent focus:border-accent">
+                    <input type="email" required placeholder="Your Email" class="w-full p-3 rounded-lg bg-gray-700 border border-gray-600 text-white focus:ring-accent focus:border-accent">
+                    <textarea required placeholder="Your Message" rows="5" class="w-full p-3 rounded-lg bg-gray-700 border border-gray-600 text-white focus:ring-accent focus:border-accent"></textarea>
+                    <button type="submit" class="w-full bg-accent hover:bg-red-600 text-white font-bold py-3 px-8 rounded-lg shadow-lg transition duration-300 transform hover:scale-[1.01]">
+                        <a href="formrespons.html">Send Message</a>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+  <footer class="bg-gray-900 text-white py-8">
+  <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
+    
+    <p class="text-sm text-center md:text-left mb-4 md:mb-0">
+      &copy; 2025 Muhammad Amin Portfolio. All Rights Reserved. Built with HTML & Tailwind CSS.
+    </p>
+
+
+    <div class="flex space-x-6">
+      <a href="https://github.com/muhammadamin-lab" target="_blank" class="hover:text-gray-400 transition transform hover:scale-110" title="GitHub">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.263.82-.583 0-.288-.01-1.05-.015-2.06-3.338.726-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.757-1.333-1.757-1.09-.744.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.304.76-1.604-2.665-.3-5.467-1.333-5.467-5.932 0-1.31.468-2.38 1.235-3.22-.123-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.5 11.5 0 0 1 3-.404c1.02.005 2.046.137 3 .404 2.29-1.552 3.296-1.23 3.296-1.23.653 1.653.242 2.873.12 3.176.77.84 1.233 1.91 1.233 3.22 0 4.61-2.807 5.628-5.48 5.922.43.37.823 1.096.823 2.21 0 1.595-.015 2.88-.015 3.27 0 .323.216.699.825.58C20.565 21.795 24 17.297 24 12c0-6.63-5.37-12-12-12z"/>
+        </svg>
+      </a>
+
+      <a href="www.linkedin.com/in/muhammad-amin-31048838a" target="_blank" class="hover:text-blue-500 transition transform hover:scale-110" title="LinkedIn">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.762 2.239 5 5 5h14c2.762 0 5-2.238 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.27c-.966 0-1.75-.79-1.75-1.75 0-.966.784-1.75 1.75-1.75s1.75.784 1.75 1.75c0 .96-.784 1.75-1.75 1.75zm13.5 11.27h-3v-5.604c0-1.337-.026-3.064-1.868-3.064-1.87 0-2.154 1.459-2.154 2.968v5.7h-3v-10h2.879v1.367h.041c.401-.757 1.379-1.555 2.838-1.555 3.034 0 3.596 1.996 3.596 4.59v5.598z"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+           
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+              
+                    e.preventDefault();
+
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+
+                    if (targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
